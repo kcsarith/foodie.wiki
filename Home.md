@@ -1,1 +1,3 @@
-Welcome to the flask-react-group-project wiki!
+Welcome to the Flask React Group Project wiki!
+
+Clone based off open table.
