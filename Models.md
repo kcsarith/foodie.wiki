@@ -39,6 +39,6 @@
 | address       | char(200)| NOT NULL     |
 | city          | char(20) | NOT NULL     |
 | state         | char(20) | NOT NULL     |
-| avg_rating    | int      | NOT NULL     |
+| avg_rating    | float(1) | NOT NULL     |
 | min_price     | int      | NOT NULL     |
 | max_price     | int      | NOT NULL     |
