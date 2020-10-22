@@ -40,3 +40,5 @@
 | city          | char(20) | NOT NULL     |
 | state         | char(20) | NOT NULL     |
 | avg_rating    | int      | NOT NULL     |
+| min_price     | int      | NOT NULL     |
+| max_price     | int      | NOT NULL     |
