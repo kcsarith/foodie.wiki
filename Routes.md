@@ -5,10 +5,7 @@ https://www.programmableweb.com/
 ## /
 
 ## /my-profile
-Shows the points earned, upcoming reservations, and past reservations.
-
-### /my-profile/favorites
-Shows any restaurants bookmarked.
+Shows the points earned, upcoming reservations, and past reservations, and favorites
 
 ### Sidebar
 1. Reservations * This is the default
