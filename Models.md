@@ -1,12 +1,15 @@
 # Users
+
 | key       | value    | Misc     |
 | --------- |:--------:| --------:|
 | id        | int      | NOT NULL |
-| nsmr      | char(50) | NOT NULL |
+| name      | char(50) | NOT NULL |
 | city      | char(20) | NOT NULL |
 | state     | char(20) | NOT NULL |
 | password  | char(100)| NOT NULL |
+
 # Reservations
+
 | key           | value    | Misc         |
 | ------------- |:--------:| ------------:|
 | id            | int      | NOT NULL     |
@@ -24,13 +27,16 @@
 | restaurant_id | int      | NOT NULL, FK |
 | content       | text     | NOT NULL     |
 | rating        | int      | NOT NULL     |
+
 # Favorites
+
 | key           | value    | Misc         |
 | ------------- |:--------:| ------------:|
 | id            | int      | NOT NULL     |
 | user_id       | int      | NOT NULL, FK |
 | restaurant_id | int      | NOT NULL, FK |
-# Restaraunts
+
+# Restaurants
 
 | key           | value    | Misc         |
 | ------------- |:--------:| ------------:|
