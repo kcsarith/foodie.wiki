@@ -13,3 +13,4 @@ Shows the points earned, upcoming reservations, and past reservations, and favor
 
 
 ## /restaurant/:id
+Shows restaurant information
