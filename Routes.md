@@ -4,7 +4,7 @@ https://www.programmableweb.com/
 # Frontend
 ## /
 
-## /my-profile
+## /my_profile
 Shows the points earned, upcoming reservations, and past reservations, and favorites
 
 ### Sidebar
@@ -18,5 +18,5 @@ Shows restaurant information
 ## /login
 User Login
 
-## /Sign-up
-User Sign-up
+## /Sign_up
+User Sign_up
