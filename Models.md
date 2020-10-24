@@ -1,13 +1,13 @@
 # Users
 
-| key       | value    | Misc           |
-| --------- |:--------:| --------------:|
-| id        | int      | NOT NULL       |
-| name      | char(50) | NOT NULL       |
-| email     | char(50) | NOT NULL Unique|
-| city      | char(20) | NOT NULL       |
-| state     | char(20) | NOT NULL       |
-| password  | char(100)| NOT NULL       |
+| key              | value    | Misc           |
+| ---------------- |:--------:| --------------:|
+| id               | int      | NOT NULL       |
+| name             | char(50) | NOT NULL       |
+| email            | char(50) | NOT NULL Unique|
+| city             | char(20) | NOT NULL       |
+| state            | char(20) | NOT NULL       |
+| hashed_password  | char(100)| NOT NULL       |
 
 # Reservations
 
